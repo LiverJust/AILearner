@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01 14:14 HKT",
+  "last_updated": "2026-12-02 15:20 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -10,7 +10,7 @@
           "title": "強到離譜！花16分鐘用Claude Code打造你的第一個AI Agent領先99%的人！一行程式碼都不用寫，從入門到進階到核心技巧一次掌握！",
           "url": "https://www.youtube.com/watch?v=eaS2dMuvSJ8",
           "published": "2026-11-29",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
@@ -24,7 +24,7 @@
           "title": "一個人20分鐘跑通 AI 短漫劇製作全流程！人物一致性搞定，50集系列連續劇也能做！最全最細 AI 真人短劇保姆級教程，從入門到精通實現商業變現！",
           "url": "https://www.youtube.com/watch?v=hzdPM1PcG3Q",
           "published": "2026-11-02",
-          "age": "4 weeks ago",
+          "age": "1 month ago",
           "is_new_today": false
         },
         {
@@ -49,10 +49,17 @@
       "url": "https://www.youtube.com/@lichangzhanglaile/videos",
       "videos": [
         {
+          "title": "李廠長 AI 實戰圈：正式招募！",
+          "url": "https://www.youtube.com/watch?v=H8dhMPSvqcU",
+          "published": "2026-12-02",
+          "age": "Today",
+          "is_new_today": true
+        },
+        {
           "title": "黃仁勳回歸，用 AI 的人要看懂這 4 件事！",
           "url": "https://www.youtube.com/watch?v=s6ipyvV2kNE",
           "published": "2026-11-29",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
@@ -74,13 +81,6 @@
           "url": "https://www.youtube.com/watch?v=V813OCL7IMA",
           "published": "2026-11-07",
           "age": "3 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "12分鐘搞懂ChatGPT Sites: 10個真實案例！",
-          "url": "https://www.youtube.com/watch?v=roHGbU1rMwE",
-          "published": "2026-10-31",
-          "age": "1 month ago",
           "is_new_today": false
         }
       ]
@@ -115,7 +115,7 @@
           "title": "Grokbot 應用實例分享：舞台劇取消，好彩AI提醒我！AI 助理幫你跟進邊件生活瑣事 #Grokbot #香港AI #廣東話 #香港AI應用 #香港Grokbot應用 #Grokbot實戰技巧",
           "url": "https://www.youtube.com/watch?v=HHjzkvz5i-U",
           "published": "2026-11-11",
-          "age": "2 weeks ago",
+          "age": "3 weeks ago",
           "is_new_today": false
         },
         {
@@ -133,37 +133,37 @@
       "url": "https://www.youtube.com/@ompshek/videos",
       "videos": [
         {
+          "title": "AI巨頭48小時集體踩煞車：RSI突破、風紀AI與監管暗戰",
+          "url": "https://www.youtube.com/watch?v=eiteYa3G2nk",
+          "published": "2026-12-01",
+          "age": "1 day ago",
+          "is_new_today": false
+        },
+        {
           "title": "為何 Grok Bot 鼓勵你開一堆 Bot？從 Tesla FSD 十年佈局拆解 Elon Musk 的數據飛輪",
           "url": "https://www.youtube.com/watch?v=NnaR_jYmM8A",
           "published": "2026-11-30",
-          "age": "1 day ago",
+          "age": "2 days ago",
           "is_new_today": false
         },
         {
           "title": "1億美元造互聯網時光機？解構強化學習（RL）與 AI 訓練的新戰場",
           "url": "https://www.youtube.com/watch?v=2IOlzklg86A",
           "published": "2026-11-27",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "MCP 兩週年大升級：AI Agent 終於識睇說明書、後台做嘢、出事前先問你！5 大新功能全拆解",
           "url": "https://www.youtube.com/watch?v=zkIKYjI02s0",
           "published": "2026-11-26",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
           "title": "OpenAI 與 Anthropic 爆安全風波：AI 67% 識破考試？Dario Amodei 長文反擊交權論 #Shorts",
           "url": "https://www.youtube.com/watch?v=0-k32ALPcQQ",
           "published": "2026-11-26",
-          "age": "5 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "用 AI 剪片之後：一日一條片，YouTube 廣告收入升至 HK$7,300｜我的內容營銷流程全公開",
-          "url": "https://www.youtube.com/watch?v=CgIlkq0QuSM",
-          "published": "2026-11-25",
           "age": "6 days ago",
           "is_new_today": false
         }
@@ -178,14 +178,14 @@
           "title": "【全民 AI 手冊】寫給一般人的 Claude 新手教學：30 分鐘完整功能解說，徹底改寫上班族的日常！",
           "url": "https://www.youtube.com/watch?v=l4sulk9jxGk",
           "published": "2026-11-26",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
           "title": "最強免費音訊軟體 Audacity 4.0 大改版：老牌免費神器徹底重生，現在好用到不像免費的！",
           "url": "https://www.youtube.com/watch?v=FckfSD6Y3Zs",
           "published": "2026-11-04",
-          "age": "3 weeks ago",
+          "age": "4 weeks ago",
           "is_new_today": false
         },
         {
@@ -262,28 +262,28 @@
           "title": "Gemini 4 Carbon 實測：能邊看畫面邊改程式，幻覺率卻升到 11%？｜泛科學院",
           "url": "https://www.youtube.com/watch?v=oQTa7LZtvo4",
           "published": "2026-11-27",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "Gemini 4 Hydrogen 實測！寫 3D 互動遊戲只要 56 秒？｜泛科學院",
           "url": "https://www.youtube.com/watch?v=-74jBe4KQdA",
           "published": "2026-11-26",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
           "title": "為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？",
           "url": "https://www.youtube.com/watch?v=rurFPRaojdE",
           "published": "2026-11-26",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
           "title": "Claude Fable 5.2 實測：自己寫作業系統、畫電路板有多強？｜泛科學院",
           "url": "https://www.youtube.com/watch?v=1dddQwY4kDU",
           "published": "2026-11-25",
-          "age": "6 days ago",
+          "age": "1 week ago",
           "is_new_today": false
         },
         {
@@ -304,35 +304,35 @@
           "title": "Google AI Studio 彻底变了！零代码做看板、原生安卓 App 与地图应用（Gemini 4 全流程教程）",
           "url": "https://www.youtube.com/watch?v=wlQTBGVxGeE",
           "published": "2026-11-30",
-          "age": "1 day ago",
+          "age": "2 days ago",
           "is_new_today": false
         },
         {
           "title": "別只把 Antigravity CLI 當聊天框！Hook 改寫指令、直接匯入 Claude 外掛與 GitHub 驗證教學｜2026 agy 進階玩法",
           "url": "https://www.youtube.com/watch?v=a2AqVK4X9dc",
           "published": "2026-11-28",
-          "age": "3 days ago",
+          "age": "4 days ago",
           "is_new_today": false
         },
         {
           "title": "零基础 | 花$0.5做出一条AI视频广告（完整保姆级教程）",
           "url": "https://www.youtube.com/watch?v=DcD77bx12wM",
           "published": "2026-11-27",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "MAGI-2实测：一张照片做出商业大片级 AI 产品广告：全流程配方 + 真实花费拆解",
           "url": "https://www.youtube.com/watch?v=bGK_iIFtqEE",
           "published": "2026-11-27",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "商家花 300 美元买这套广告，我用 AI 只花了不到20美元",
           "url": "https://www.youtube.com/watch?v=gdggHLA8QQ8",
           "published": "2026-11-26",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         }
       ]
