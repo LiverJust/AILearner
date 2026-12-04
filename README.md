@@ -3,7 +3,7 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-04 16:47 HKT*
+*Last updated: 2026-12-05 02:29 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
@@ -29,21 +29,21 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Google Antigravity 香港終於正式用到！開通教學\|US$300 迎新額度點用？Gemini 4 四款模型點揀？#GoogleAntigravity #Gemini4 #廣東話](https://www.youtube.com/watch?v=ZIO-neguXwE) | 2 weeks ago |
-| 2 | [Grok bot 香港老闆的 10 個工作與生活實戰：我每日點用 Grok Bot？#GrokBot #AI助理 #AI生活應用 #AI工具 #我想用AI賺錢 #廣東話 #香港AI應用 #香港AI教學](https://www.youtube.com/watch?v=vbkNbM3jP-o) | 4 weeks ago |
-| 3 | [善用AI工具口述整理工作的實測示範：我點用 Typeless AI 語音整理工作？真係估唔到咁好用！ #AI語音輸入 #AI工具 #廣東話 #TypelessAI #香港AI #工作效率](https://www.youtube.com/watch?v=_EtoUpwbBGE) | 1 month ago |
-| 4 | [由諗橋到 IG 出 Post！Grokbot + Higgsfield MCP 幫產品做搞笑短片：真AI Agent 自動化社交平台管理 #HiggsfieldMCP #AIAgent #AI影片製作](https://www.youtube.com/watch?v=EUVxwy6FdVs) | 1 month ago |
-| 5 | [ChatGPT Dots、Manus Cue 香港實試：以後唔洗自己設定AI助理？由開通到交代工作 #ChatGPTdots #ManusCue #AIAgent #廣東話 #香港AI應用](https://www.youtube.com/watch?v=I7PMmmIv_Ro) | 2 months ago |
+| 1 | [我用一隊 AI 員工，幫自己間公司整咗個 App！\|Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App](https://www.youtube.com/watch?v=CeSD-H-lGGI) | Today |
+| 2 | [Google Antigravity 香港終於正式用到！開通教學\|US$300 迎新額度點用？Gemini 4 四款模型點揀？#GoogleAntigravity #Gemini4 #廣東話](https://www.youtube.com/watch?v=ZIO-neguXwE) | 2 weeks ago |
+| 3 | [Grok bot 香港老闆的 10 個工作與生活實戰：我每日點用 Grok Bot？#GrokBot #AI助理 #AI生活應用 #AI工具 #我想用AI賺錢 #廣東話 #香港AI應用 #香港AI教學](https://www.youtube.com/watch?v=vbkNbM3jP-o) | 4 weeks ago |
+| 4 | [善用AI工具口述整理工作的實測示範：我點用 Typeless AI 語音整理工作？真係估唔到咁好用！ #AI語音輸入 #AI工具 #廣東話 #TypelessAI #香港AI #工作效率](https://www.youtube.com/watch?v=_EtoUpwbBGE) | 1 month ago |
+| 5 | [由諗橋到 IG 出 Post！Grokbot + Higgsfield MCP 幫產品做搞笑短片：真AI Agent 自動化社交平台管理 #HiggsfieldMCP #AIAgent #AI影片製作](https://www.youtube.com/watch?v=EUVxwy6FdVs) | 1 month ago |
 
 ### 阿石OMP · [@ompshek](https://www.youtube.com/@ompshek/videos)
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Tesla AI SpaceX 合併 \| 打造 Macrohard 自主工作 AI 員工](https://www.youtube.com/watch?v=BlUbovHPw7Q) | 1 day ago |
-| 2 | [AI巨頭48小時集體踩煞車：RSI突破、風紀AI與監管暗戰](https://www.youtube.com/watch?v=eiteYa3G2nk) | 3 days ago |
-| 3 | [為何 Grok Bot 鼓勵你開一堆 Bot？從 Tesla FSD 十年佈局拆解 Elon Musk 的數據飛輪](https://www.youtube.com/watch?v=NnaR_jYmM8A) | 4 days ago |
-| 4 | [1億美元造互聯網時光機？解構強化學習（RL）與 AI 訓練的新戰場](https://www.youtube.com/watch?v=2IOlzklg86A) | 1 week ago |
-| 5 | [MCP 兩週年大升級：AI Agent 終於識睇說明書、後台做嘢、出事前先問你！5 大新功能全拆解](https://www.youtube.com/watch?v=zkIKYjI02s0) | 1 week ago |
+| 1 | [AI 逼全球換鎖：科技巨頭呼籲轉用後量子密碼\|RSA 如何保護你的網上銀行？](https://www.youtube.com/watch?v=66_9N_CksS0) | Today |
+| 2 | [Tesla AI SpaceX 合併 \| 打造 Macrohard 自主工作 AI 員工](https://www.youtube.com/watch?v=BlUbovHPw7Q) | 1 day ago |
+| 3 | [AI巨頭48小時集體踩煞車：RSI突破、風紀AI與監管暗戰](https://www.youtube.com/watch?v=eiteYa3G2nk) | 3 days ago |
+| 4 | [為何 Grok Bot 鼓勵你開一堆 Bot？從 Tesla FSD 十年佈局拆解 Elon Musk 的數據飛輪](https://www.youtube.com/watch?v=NnaR_jYmM8A) | 4 days ago |
+| 5 | [1億美元造互聯網時光機？解構強化學習（RL）與 AI 訓練的新戰場](https://www.youtube.com/watch?v=2IOlzklg86A) | 1 week ago |
 
 ### PAPAYA 電腦教室 · [@papayaclass](https://www.youtube.com/@papayaclass/videos)
 
@@ -79,11 +79,11 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Claude Code 2.1.335 重大更新实测！7 个最实用新功能 + 3 个必看避坑](https://www.youtube.com/watch?v=-49ZjWMDKNA) | 1 day ago |
-| 2 | [Google AI Ultra 5x $99.99 值不值？我用 Antigravity + Gemini 4 高思考跑通一套自动化工具](https://www.youtube.com/watch?v=bOBgYpQ5BHI) | 1 day ago |
-| 3 | [什么是模型蒸馏？9分钟零公式动画，4步看懂怎么把超大AI装进普通电脑](https://www.youtube.com/watch?v=_ZPuRHZXCUU) | 2 days ago |
-| 4 | [Google AI Studio 彻底变了！零代码做看板、原生安卓 App 与地图应用（Gemini 4 全流程教程）](https://www.youtube.com/watch?v=wlQTBGVxGeE) | 4 days ago |
-| 5 | [別只把 Antigravity CLI 當聊天框！Hook 改寫指令、直接匯入 Claude 外掛與 GitHub 驗證教學\|2026 agy 進階玩法](https://www.youtube.com/watch?v=a2AqVK4X9dc) | 6 days ago |
+| 1 | [Claude Code intent.md 实测：我把 Anthropic 的工作流完整跑了一遍（intent → spec → plan → code）](https://www.youtube.com/watch?v=mF18A47sLkg) | Today |
+| 2 | [Claude Code 2.1.335 重大更新实测！7 个最实用新功能 + 3 个必看避坑](https://www.youtube.com/watch?v=-49ZjWMDKNA) | 1 day ago |
+| 3 | [Google AI Ultra 5x $99.99 值不值？我用 Antigravity + Gemini 4 高思考跑通一套自动化工具](https://www.youtube.com/watch?v=bOBgYpQ5BHI) | 1 day ago |
+| 4 | [什么是模型蒸馏？9分钟零公式动画，4步看懂怎么把超大AI装进普通电脑](https://www.youtube.com/watch?v=_ZPuRHZXCUU) | 2 days ago |
+| 5 | [Google AI Studio 彻底变了！零代码做看板、原生安卓 App 与地图应用（Gemini 4 全流程教程）](https://www.youtube.com/watch?v=wlQTBGVxGeE) | 4 days ago |
 
 ---
 
