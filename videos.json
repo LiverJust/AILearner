@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-05 20:44 HKT",
+  "last_updated": "2026-12-06 06:30 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -28,7 +28,7 @@
           "is_new_today": false
         },
         {
-          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片...",
+          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片紅利，早用早贏！",
           "url": "https://www.youtube.com/watch?v=v7UUfn7JQNk",
           "published": "2026-10-17",
           "age": "1 month ago",
@@ -53,7 +53,7 @@
           "url": "https://www.youtube.com/watch?v=ezpYYR1DMoE",
           "published": "2026-12-05",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "李廠長 AI 實戰圈：正式招募！",
@@ -105,24 +105,24 @@
           "is_new_today": false
         },
         {
-          "title": "Grok bot 香港老闆的 10 個工作與生活實戰：我每日點用 Grok Bot？#GrokBot #AI助理 #AI生活應用 #AI工具 #我想用AI賺錢 #廣東話 #香港AI應用 #香港AI教學",
-          "url": "https://www.youtube.com/watch?v=vbkNbM3jP-o",
-          "published": "2026-11-06",
-          "age": "4 weeks ago",
+          "title": "Grokbot 香港實際應用案例分享：收藏工具或Skills，叫AI隨時分析同幫你搵返 #Grokbot #香港AI #香港Grokbot應用 #我想用AI賺錢 #Grokbot實用教學 #廣東話",
+          "url": "https://www.youtube.com/watch?v=WPxF_mQEOto",
+          "published": "2026-11-15",
+          "age": "2 weeks ago",
           "is_new_today": false
         },
         {
-          "title": "善用AI工具口述整理工作的實測示範：我點用 Typeless AI 語音整理工作？真係估唔到咁好用！ #AI語音輸入 #AI工具 #廣東話 #TypelessAI #香港AI #工作效率",
-          "url": "https://www.youtube.com/watch?v=_EtoUpwbBGE",
-          "published": "2026-10-23",
-          "age": "1 month ago",
+          "title": "Grokbot實際應用案例分享：會議前後由AI幫忙整理！香港老闆點樣用Grokbot提升效率？#grokbot #香港AI應用 #廣東話 #我想用AI賺錢 #Grokbot應用",
+          "url": "https://www.youtube.com/watch?v=9zmMGf5W-iM",
+          "published": "2026-11-13",
+          "age": "3 weeks ago",
           "is_new_today": false
         },
         {
-          "title": "由諗橋到 IG 出 Post！Grokbot + Higgsfield MCP 幫產品做搞笑短片：真AI Agent 自動化社交平台管理 #HiggsfieldMCP #AIAgent #AI影片製作",
-          "url": "https://www.youtube.com/watch?v=EUVxwy6FdVs",
-          "published": "2026-10-17",
-          "age": "1 month ago",
+          "title": "Grokbot 應用實例分享：舞台劇取消，好彩AI提醒我！AI 助理幫你跟進邊件生活瑣事 #Grokbot #香港AI #廣東話 #香港AI應用 #香港Grokbot應用 #Grokbot實戰技巧",
+          "url": "https://www.youtube.com/watch?v=HHjzkvz5i-U",
+          "published": "2026-11-11",
+          "age": "3 weeks ago",
           "is_new_today": false
         }
       ]
@@ -140,7 +140,14 @@
           "is_new_today": false
         },
         {
-          "title": "Tesla AI SpaceX 合併 | 打造 Macrohard 自主工作 AI 員工",
+          "title": "八大科技巨頭罕見聯合聲明！美政府與 Cloudflare CEO 警告加速升級後量子加密 #Shorts",
+          "url": "https://www.youtube.com/watch?v=bGF58pJEg60",
+          "published": "2026-12-03",
+          "age": "2 days ago",
+          "is_new_today": false
+        },
+        {
+          "title": "Tesla AI  SpaceX 合併 | 打造 Macrohard 自主工作 AI 員工",
           "url": "https://www.youtube.com/watch?v=BlUbovHPw7Q",
           "published": "2026-12-03",
           "age": "2 days ago",
@@ -158,13 +165,6 @@
           "url": "https://www.youtube.com/watch?v=NnaR_jYmM8A",
           "published": "2026-11-30",
           "age": "5 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "1億美元造互聯網時光機？解構強化學習（RL）與 AI 訓練的新戰場",
-          "url": "https://www.youtube.com/watch?v=2IOlzklg86A",
-          "published": "2026-11-27",
-          "age": "1 week ago",
           "is_new_today": false
         }
       ]
@@ -266,6 +266,20 @@
           "is_new_today": false
         },
         {
+          "title": "Gemini 4 Carbon 實測：能邊看畫面邊改程式，幻覺率卻升到 11%？｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=oQTa7LZtvo4",
+          "published": "2026-11-27",
+          "age": "1 week ago",
+          "is_new_today": false
+        },
+        {
+          "title": "Gemini 4 Hydrogen 實測！寫 3D 互動遊戲只要 56 秒？｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=-74jBe4KQdA",
+          "published": "2026-11-26",
+          "age": "1 week ago",
+          "is_new_today": false
+        },
+        {
           "title": "為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？",
           "url": "https://www.youtube.com/watch?v=rurFPRaojdE",
           "published": "2026-11-26",
@@ -273,24 +287,10 @@
           "is_new_today": false
         },
         {
-          "title": "Gemini 黑五優惠半價大放送！Carbon、Hydrogen 到底好不好用？",
-          "url": "https://www.youtube.com/watch?v=NTmbr0LoZiY",
-          "published": "2026-11-17",
-          "age": "2 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "AI 怎樣記得我？3 招讓 Claude 記住你的工作方式｜泛科學院",
-          "url": "https://www.youtube.com/watch?v=aMxxskHjhxY",
-          "published": "2026-11-12",
-          "age": "3 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "別再罵 AI 了！實測對 AI 兇根本沒比較準？3 招這樣下指令，回答品質直接翻倍｜泛科學院",
-          "url": "https://www.youtube.com/watch?v=LhW5Fsv7ShY",
-          "published": "2026-11-02",
-          "age": "1 month ago",
+          "title": "Claude Fable 5.2 實測：自己寫作業系統、畫電路板有多強？｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=1dddQwY4kDU",
+          "published": "2026-11-25",
+          "age": "1 week ago",
           "is_new_today": false
         }
       ]
@@ -301,11 +301,18 @@
       "url": "https://www.youtube.com/@YAHAClass/featured",
       "videos": [
         {
+          "title": "Claude Code 全新 Code Mode 深度实测：15 次对比测试，真正变了什么？",
+          "url": "https://www.youtube.com/watch?v=nIR0tgu7SJY",
+          "published": "2026-12-05",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
           "title": "Claude Code Mods 居然能这么玩？只靠快捷键做出 5 个离谱小游戏（附完整提示词）",
           "url": "https://www.youtube.com/watch?v=8WQZ3oRUPdk",
           "published": "2026-12-05",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "Claude Code intent.md 实测：我把 Anthropic 的工作流完整跑了一遍（intent → spec → plan → code）",
@@ -326,13 +333,6 @@
           "url": "https://www.youtube.com/watch?v=bOBgYpQ5BHI",
           "published": "2026-12-03",
           "age": "2 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "什么是模型蒸馏？9分钟零公式动画，4步看懂怎么把超大AI装进普通电脑",
-          "url": "https://www.youtube.com/watch?v=_ZPuRHZXCUU",
-          "published": "2026-12-02",
-          "age": "3 days ago",
           "is_new_today": false
         }
       ]
