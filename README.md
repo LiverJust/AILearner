@@ -3,7 +3,7 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-09 05:36 HKT*
+*Last updated: 2026-12-10 01:26 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
@@ -19,8 +19,8 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [短時間用 AI 學會任何事\|五步打造 AI 學習系統](https://www.youtube.com/watch?v=ezpYYR1DMoE) | 3 days ago |
-| 2 | [李廠長 AI 實戰圈：正式招募！](https://www.youtube.com/watch?v=H8dhMPSvqcU) | 6 days ago |
+| 1 | [短時間用 AI 學會任何事\|五步打造 AI 學習系統](https://www.youtube.com/watch?v=ezpYYR1DMoE) | 4 days ago |
+| 2 | [李廠長 AI 實戰圈：正式招募！](https://www.youtube.com/watch?v=H8dhMPSvqcU) | 1 week ago |
 | 3 | [黃仁勳回歸，用 AI 的人要看懂這 4 件事！](https://www.youtube.com/watch?v=s6ipyvV2kNE) | 1 week ago |
 | 4 | [全新 Claude 2.0: 你需要了解的10個新功能！Claude Code不再只是寫代碼！](https://www.youtube.com/watch?v=3GBv0OftNrk) | 2 weeks ago |
 | 5 | [Anthropic 發布了有史以來最強的AI模型: Claude Fable 5.2！](https://www.youtube.com/watch?v=QTawe_f0FV4) | 3 weeks ago |
@@ -29,7 +29,7 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [我用一隊 AI 員工，幫自己間公司整咗個 App！\|Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App](https://www.youtube.com/watch?v=CeSD-H-lGGI) | 4 days ago |
+| 1 | [我用一隊 AI 員工，幫自己間公司整咗個 App！\|Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App](https://www.youtube.com/watch?v=CeSD-H-lGGI) | 5 days ago |
 | 2 | [Google Antigravity 香港終於正式用到！開通教學\|US$300 迎新額度點用？Gemini 4 四款模型點揀？#GoogleAntigravity #Gemini4 #廣東話](https://www.youtube.com/watch?v=ZIO-neguXwE) | 2 weeks ago |
 | 3 | [Grok bot 香港老闆的 10 個工作與生活實戰：我每日點用 Grok Bot？#GrokBot #AI助理 #AI生活應用 #AI工具 #我想用AI賺錢 #廣東話 #香港AI應用 #香港AI教學](https://www.youtube.com/watch?v=vbkNbM3jP-o) | 1 month ago |
 | 4 | [善用AI工具口述整理工作的實測示範：我點用 Typeless AI 語音整理工作？真係估唔到咁好用！ #AI語音輸入 #AI工具 #廣東話 #TypelessAI #香港AI #工作效率](https://www.youtube.com/watch?v=_EtoUpwbBGE) | 1 month ago |
@@ -39,17 +39,17 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Gemini 4 為何突然反超 GPT、Claude？拆解 Google 十萬工程師「人海戰術」](https://www.youtube.com/watch?v=-t2oFDUbwsk) | Today |
-| 2 | [OpenAI 研究員辭職警告：人類將住進 AI「動物園」？p(zoo) 與腦機介面之爭](https://www.youtube.com/watch?v=YvTDEyBHdYQ) | 1 day ago |
-| 3 | [AI 逼全球換鎖：科技巨頭呼籲轉用後量子密碼\|RSA 如何保護你的網上銀行？](https://www.youtube.com/watch?v=66_9N_CksS0) | 4 days ago |
-| 4 | [Tesla AI SpaceX 合併 \| 打造 Macrohard 自主工作 AI 員工](https://www.youtube.com/watch?v=BlUbovHPw7Q) | 5 days ago |
+| 1 | [Gemini 4 為何突然反超 GPT、Claude？拆解 Google 十萬工程師「人海戰術」](https://www.youtube.com/watch?v=-t2oFDUbwsk) | 1 day ago |
+| 2 | [OpenAI 研究員辭職警告：人類將住進 AI「動物園」？p(zoo) 與腦機介面之爭](https://www.youtube.com/watch?v=YvTDEyBHdYQ) | 2 days ago |
+| 3 | [AI 逼全球換鎖：科技巨頭呼籲轉用後量子密碼\|RSA 如何保護你的網上銀行？](https://www.youtube.com/watch?v=66_9N_CksS0) | 5 days ago |
+| 4 | [Tesla AI SpaceX 合併 \| 打造 Macrohard 自主工作 AI 員工](https://www.youtube.com/watch?v=BlUbovHPw7Q) | 6 days ago |
 | 5 | [AI巨頭48小時集體踩煞車：RSI突破、風紀AI與監管暗戰](https://www.youtube.com/watch?v=eiteYa3G2nk) | 1 week ago |
 
 ### PAPAYA 電腦教室 · [@papayaclass](https://www.youtube.com/@papayaclass/videos)
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！](https://www.youtube.com/watch?v=TlNiTEpCQvc) | Today |
+| 1 | [Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！](https://www.youtube.com/watch?v=TlNiTEpCQvc) | 1 day ago |
 | 2 | [【全民 AI 手冊】寫給一般人的 Claude 新手教學：30 分鐘完整功能解說，徹底改寫上班族的日常！](https://www.youtube.com/watch?v=l4sulk9jxGk) | 1 week ago |
 | 3 | [最強免費音訊軟體 Audacity 4.0 大改版：老牌免費神器徹底重生，現在好用到不像免費的！](https://www.youtube.com/watch?v=FckfSD6Y3Zs) | 1 month ago |
 | 4 | [為什麼一堆人在瘋 Grok Bot？全網公認最簡單又好玩的 AI 助理，輕鬆組建你專屬的數位分身小隊！](https://www.youtube.com/watch?v=hJdEb0N_0sc) | 1 month ago |
@@ -69,7 +69,7 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！](https://www.youtube.com/watch?v=9QDRVR-TGLU) | 5 days ago |
+| 1 | [90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！](https://www.youtube.com/watch?v=9QDRVR-TGLU) | 6 days ago |
 | 2 | [為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？](https://www.youtube.com/watch?v=rurFPRaojdE) | 1 week ago |
 | 3 | [Gemini 黑五優惠半價大放送！Carbon、Hydrogen 到底好不好用？](https://www.youtube.com/watch?v=NTmbr0LoZiY) | 3 weeks ago |
 | 4 | [AI 怎樣記得我？3 招讓 Claude 記住你的工作方式\|泛科學院](https://www.youtube.com/watch?v=aMxxskHjhxY) | 3 weeks ago |
@@ -79,11 +79,11 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Claude Code 2 1 339 重磅更新：123 项变更全解析！升级前必看 5 个大坑与 VS Code 新界面](https://www.youtube.com/watch?v=CtKztpfAR_g) | Today |
-| 2 | [NotebookLM 官方 API + MCP 接入 Claude Code 全实测：登录被拦怎么修？哪些真能用？](https://www.youtube.com/watch?v=PeLkvtzsC9I) | 1 day ago |
-| 3 | [别让 Google AI 会员白送的显卡过期！官方Colab CLI 零本地跑Gemma 4 26B大模型实测](https://www.youtube.com/watch?v=5TZtmpzfixU) | 2 days ago |
-| 4 | [Claude Code 全新 Code Mode 深度实测：15 次对比测试，真正变了什么？](https://www.youtube.com/watch?v=nIR0tgu7SJY) | 3 days ago |
-| 5 | [Claude Code intent.md 实测：我把 Anthropic 的工作流完整跑了一遍（intent → spec → plan → code）](https://www.youtube.com/watch?v=mF18A47sLkg) | 4 days ago |
+| 1 | [Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）](https://www.youtube.com/watch?v=IlSsk4KPgT8) | Today |
+| 2 | [Claude Code 2 1 339 重磅更新：123 项变更全解析！升级前必看 5 个大坑与 VS Code 新界面](https://www.youtube.com/watch?v=CtKztpfAR_g) | 1 day ago |
+| 3 | [NotebookLM 官方 API + MCP 接入 Claude Code 全实测：登录被拦怎么修？哪些真能用？](https://www.youtube.com/watch?v=PeLkvtzsC9I) | 2 days ago |
+| 4 | [别让 Google AI 会员白送的显卡过期！官方Colab CLI 零本地跑Gemma 4 26B大模型实测](https://www.youtube.com/watch?v=5TZtmpzfixU) | 3 days ago |
+| 5 | [Claude Code 全新 Code Mode 深度实测：15 次对比测试，真正变了什么？](https://www.youtube.com/watch?v=nIR0tgu7SJY) | 4 days ago |
 
 ---
 

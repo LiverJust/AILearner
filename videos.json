@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 05:36 HKT",
+  "last_updated": "2026-12-10 01:26 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -52,14 +52,14 @@
           "title": "短時間用 AI 學會任何事｜五步打造 AI 學習系統",
           "url": "https://www.youtube.com/watch?v=ezpYYR1DMoE",
           "published": "2026-12-05",
-          "age": "3 days ago",
+          "age": "4 days ago",
           "is_new_today": false
         },
         {
           "title": "李廠長 AI 實戰圈：正式招募！",
           "url": "https://www.youtube.com/watch?v=H8dhMPSvqcU",
           "published": "2026-12-02",
-          "age": "6 days ago",
+          "age": "1 week ago",
           "is_new_today": false
         },
         {
@@ -94,7 +94,7 @@
           "title": "我用一隊 AI 員工，幫自己間公司整咗個 App！｜Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App",
           "url": "https://www.youtube.com/watch?v=CeSD-H-lGGI",
           "published": "2026-12-04",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
@@ -136,28 +136,28 @@
           "title": "Gemini 4 為何突然反超 GPT、Claude？拆解 Google 十萬工程師「人海戰術」",
           "url": "https://www.youtube.com/watch?v=-t2oFDUbwsk",
           "published": "2026-12-08",
-          "age": "Today",
+          "age": "1 day ago",
           "is_new_today": false
         },
         {
           "title": "OpenAI 研究員辭職警告：人類將住進 AI「動物園」？p(zoo) 與腦機介面之爭",
           "url": "https://www.youtube.com/watch?v=YvTDEyBHdYQ",
           "published": "2026-12-07",
-          "age": "1 day ago",
+          "age": "2 days ago",
           "is_new_today": false
         },
         {
           "title": "AI 逼全球換鎖：科技巨頭呼籲轉用後量子密碼｜RSA 如何保護你的網上銀行？",
           "url": "https://www.youtube.com/watch?v=66_9N_CksS0",
           "published": "2026-12-04",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "Tesla AI SpaceX 合併 | 打造 Macrohard 自主工作 AI 員工",
           "url": "https://www.youtube.com/watch?v=BlUbovHPw7Q",
           "published": "2026-12-03",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
@@ -178,7 +178,7 @@
           "title": "Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！",
           "url": "https://www.youtube.com/watch?v=TlNiTEpCQvc",
           "published": "2026-12-08",
-          "age": "Today",
+          "age": "1 day ago",
           "is_new_today": false
         },
         {
@@ -262,7 +262,7 @@
           "title": "90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！",
           "url": "https://www.youtube.com/watch?v=9QDRVR-TGLU",
           "published": "2026-12-03",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
@@ -301,37 +301,37 @@
       "url": "https://www.youtube.com/@YAHAClass/featured",
       "videos": [
         {
+          "title": "Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）",
+          "url": "https://www.youtube.com/watch?v=IlSsk4KPgT8",
+          "published": "2026-12-09",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
           "title": "Claude Code 2 1 339 重磅更新：123 项变更全解析！升级前必看 5 个大坑与 VS Code 新界面",
           "url": "https://www.youtube.com/watch?v=CtKztpfAR_g",
           "published": "2026-12-08",
-          "age": "Today",
+          "age": "1 day ago",
           "is_new_today": false
         },
         {
           "title": "NotebookLM 官方 API + MCP 接入 Claude Code 全实测：登录被拦怎么修？哪些真能用？",
           "url": "https://www.youtube.com/watch?v=PeLkvtzsC9I",
           "published": "2026-12-07",
-          "age": "1 day ago",
+          "age": "2 days ago",
           "is_new_today": false
         },
         {
           "title": "别让 Google AI 会员白送的显卡过期！官方Colab CLI 零本地跑Gemma 4 26B大模型实测",
           "url": "https://www.youtube.com/watch?v=5TZtmpzfixU",
           "published": "2026-12-06",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
           "title": "Claude Code 全新 Code Mode 深度实测：15 次对比测试，真正变了什么？",
           "url": "https://www.youtube.com/watch?v=nIR0tgu7SJY",
           "published": "2026-12-05",
-          "age": "3 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Claude Code intent.md 实测：我把 Anthropic 的工作流完整跑了一遍（intent → spec → plan → code）",
-          "url": "https://www.youtube.com/watch?v=mF18A47sLkg",
-          "published": "2026-12-04",
           "age": "4 days ago",
           "is_new_today": false
         }
