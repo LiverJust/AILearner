@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 17:42 HKT",
+  "last_updated": "2026-12-19 23:14 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -315,13 +315,6 @@
           "is_new_today": false
         },
         {
-          "title": "Rust 接入 Claude 官方 SDK 实战：从零跑通 + 避开首次编译 2 个大坑（anthropic 0 2 0）",
-          "url": "https://www.youtube.com/watch?v=hxA197QEd1U",
-          "published": "2026-12-17",
-          "age": "2 days ago",
-          "is_new_today": false
-        },
-        {
           "title": "Claude Code 代码审查 /eval-builder 实测教程",
           "url": "https://www.youtube.com/watch?v=YzRgr-pETBk",
           "published": "2026-12-16",
@@ -333,6 +326,13 @@
           "url": "https://www.youtube.com/watch?v=27h5cTnSNi0",
           "published": "2026-12-14",
           "age": "5 days ago",
+          "is_new_today": false
+        },
+        {
+          "title": "Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）",
+          "url": "https://www.youtube.com/watch?v=IlSsk4KPgT8",
+          "published": "2026-12-09",
+          "age": "1 week ago",
           "is_new_today": false
         }
       ]

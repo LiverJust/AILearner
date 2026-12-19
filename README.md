@@ -3,7 +3,7 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-19 17:42 HKT*
+*Last updated: 2026-12-19 23:14 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
@@ -81,9 +81,9 @@
 |---|-------|-----|
 | 1 | [睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度](https://www.youtube.com/watch?v=-WVNwcl1wRM) | Today |
 | 2 | [Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战](https://www.youtube.com/watch?v=DvIrxlswkxc) | 1 day ago |
-| 3 | [Rust 接入 Claude 官方 SDK 实战：从零跑通 + 避开首次编译 2 个大坑（anthropic 0 2 0）](https://www.youtube.com/watch?v=hxA197QEd1U) | 2 days ago |
-| 4 | [Claude Code 代码审查 /eval-builder 实测教程](https://www.youtube.com/watch?v=YzRgr-pETBk) | 3 days ago |
-| 5 | [Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）](https://www.youtube.com/watch?v=27h5cTnSNi0) | 5 days ago |
+| 3 | [Claude Code 代码审查 /eval-builder 实测教程](https://www.youtube.com/watch?v=YzRgr-pETBk) | 3 days ago |
+| 4 | [Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）](https://www.youtube.com/watch?v=27h5cTnSNi0) | 5 days ago |
+| 5 | [Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）](https://www.youtube.com/watch?v=IlSsk4KPgT8) | 1 week ago |
 
 ---
 
