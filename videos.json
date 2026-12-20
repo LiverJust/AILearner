@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20 23:27 HKT",
+  "last_updated": "2026-12-21 03:40 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -305,7 +305,7 @@
           "url": "https://www.youtube.com/watch?v=6nK6ewkti0M",
           "published": "2026-12-20",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度",
