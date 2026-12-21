@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21 03:40 HKT",
+  "last_updated": "2026-12-21 19:17 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -10,7 +10,7 @@
           "title": "如何製作AI漫短劇？火到台灣的《持械入宋》AI 短漫劇播放 120 億！公開爆紅的AI短劇工作流！只用一台電腦，一天量產100集AI短漫劇！",
           "url": "https://www.youtube.com/watch?v=to8vR-vbq1Y",
           "published": "2026-12-14",
-          "age": "6 days ago",
+          "age": "1 week ago",
           "is_new_today": false
         },
         {
@@ -49,10 +49,17 @@
       "url": "https://www.youtube.com/@lichangzhanglaile/videos",
       "videos": [
         {
+          "title": "ChatGPT Skydive: 開口就讓 AI 幫你操作電腦！6 個案例一次看懂！",
+          "url": "https://www.youtube.com/watch?v=9qDcLgXUzlI",
+          "published": "2026-12-21",
+          "age": "Today",
+          "is_new_today": true
+        },
+        {
           "title": "OpenAI強勢回歸！GPT-6.3 Astra比想像中強太多了！",
           "url": "https://www.youtube.com/watch?v=50axxQnpi3A",
           "published": "2026-12-18",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
@@ -75,13 +82,6 @@
           "published": "2026-12-02",
           "age": "2 weeks ago",
           "is_new_today": false
-        },
-        {
-          "title": "黃仁勳回歸，用 AI 的人要看懂這 4 件事！",
-          "url": "https://www.youtube.com/watch?v=s6ipyvV2kNE",
-          "published": "2026-11-29",
-          "age": "3 weeks ago",
-          "is_new_today": false
         }
       ]
     },
@@ -94,7 +94,7 @@
           "title": "一句話叫 ChatGPT 操控 Mac！Skydive 點開通？點解我唔敢長開？",
           "url": "https://www.youtube.com/watch?v=1MJNb4kUDdA",
           "published": "2026-12-18",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
@@ -136,28 +136,28 @@
           "title": "「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍",
           "url": "https://www.youtube.com/watch?v=LAtEqtzBe9w",
           "published": "2026-12-18",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
           "title": "餐廳 CCTV 變身月費 $36「AI 店長」？實測 Gemini Decision 2：分析菜單、排隊、執枱",
           "url": "https://www.youtube.com/watch?v=FsqY1aozjDY",
           "published": "2026-12-17",
-          "age": "3 days ago",
+          "age": "4 days ago",
           "is_new_today": false
         },
         {
           "title": "Nano Banana 3 拆圖層實測：平面圖變 Photoshop 圖層，比 Canva 更好用？Gemini 網頁版修圖教學",
           "url": "https://www.youtube.com/watch?v=7N4_NFe6vjI",
           "published": "2026-12-15",
-          "age": "5 days ago",
+          "age": "6 days ago",
           "is_new_today": false
         },
         {
           "title": "AI 平咗 84%，點解張單反而貴咗？一次睇明 AI Agent、Cache 同記憶體大戰",
           "url": "https://www.youtube.com/watch?v=3dJrQJ3i7Dw",
           "published": "2026-12-14",
-          "age": "6 days ago",
+          "age": "1 week ago",
           "is_new_today": false
         },
         {
@@ -174,6 +174,13 @@
       "handle": "@papayaclass",
       "url": "https://www.youtube.com/@papayaclass/videos",
       "videos": [
+        {
+          "title": "從入門到精通的 Muse 教學！避開隱私地雷加上進階實戰技巧，讓你安心把 Muse 用到極致！",
+          "url": "https://www.youtube.com/watch?v=hpnsGbbGdXs",
+          "published": "2026-12-21",
+          "age": "Today",
+          "is_new_today": true
+        },
         {
           "title": "Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！",
           "url": "https://www.youtube.com/watch?v=TlNiTEpCQvc",
@@ -199,13 +206,6 @@
           "title": "為什麼一堆人在瘋 Grok Bot？全網公認最簡單又好玩的 AI 助理，輕鬆組建你專屬的數位分身小隊！",
           "url": "https://www.youtube.com/watch?v=hJdEb0N_0sc",
           "published": "2026-10-20",
-          "age": "2 months ago",
-          "is_new_today": false
-        },
-        {
-          "title": "免 AI 訂閱！用 Excel 輕鬆實現自動化！Power Query 手把手基礎教學，一鍵自動清理所有雜亂資料！",
-          "url": "https://www.youtube.com/watch?v=3nuFa5yEvvQ",
-          "published": "2026-10-08",
           "age": "2 months ago",
           "is_new_today": false
         }
@@ -262,7 +262,7 @@
           "title": "不用拍也不用剪！82 張貓咪照變成卡點短影音｜Antigravity ＋ Nano Banana 3 AI 教學 ｜泛科學院",
           "url": "https://www.youtube.com/watch?v=mIFW4WcNx8Q",
           "published": "2026-12-17",
-          "age": "3 days ago",
+          "age": "4 days ago",
           "is_new_today": false
         },
         {
@@ -301,38 +301,38 @@
       "url": "https://www.youtube.com/@YAHAClass/featured",
       "videos": [
         {
-          "title": "Cursor改名Grok Build！2026 Cursor AI最新工作流教程：Rules/Skills/MCP/Hooks防坑",
-          "url": "https://www.youtube.com/watch?v=6nK6ewkti0M",
-          "published": "2026-12-20",
-          "age": "Today",
-          "is_new_today": false
-        },
-        {
           "title": "睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度",
           "url": "https://www.youtube.com/watch?v=-WVNwcl1wRM",
           "published": "2026-12-19",
-          "age": "1 day ago",
+          "age": "2 days ago",
           "is_new_today": false
         },
         {
           "title": "Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战",
           "url": "https://www.youtube.com/watch?v=DvIrxlswkxc",
           "published": "2026-12-18",
-          "age": "2 days ago",
+          "age": "3 days ago",
           "is_new_today": false
         },
         {
           "title": "Claude Code 代码审查 /eval-builder 实测教程",
           "url": "https://www.youtube.com/watch?v=YzRgr-pETBk",
           "published": "2026-12-16",
-          "age": "4 days ago",
+          "age": "5 days ago",
           "is_new_today": false
         },
         {
           "title": "Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）",
           "url": "https://www.youtube.com/watch?v=27h5cTnSNi0",
           "published": "2026-12-14",
-          "age": "6 days ago",
+          "age": "1 week ago",
+          "is_new_today": false
+        },
+        {
+          "title": "Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）",
+          "url": "https://www.youtube.com/watch?v=IlSsk4KPgT8",
+          "published": "2026-12-09",
+          "age": "1 week ago",
           "is_new_today": false
         }
       ]

@@ -3,13 +3,13 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-21 03:40 HKT*
+*Last updated: 2026-12-21 19:17 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [如何製作AI漫短劇？火到台灣的《持械入宋》AI 短漫劇播放 120 億！公開爆紅的AI短劇工作流！只用一台電腦，一天量產100集AI短漫劇！](https://www.youtube.com/watch?v=to8vR-vbq1Y) | 6 days ago |
+| 1 | [如何製作AI漫短劇？火到台灣的《持械入宋》AI 短漫劇播放 120 億！公開爆紅的AI短劇工作流！只用一台電腦，一天量產100集AI短漫劇！](https://www.youtube.com/watch?v=to8vR-vbq1Y) | 1 week ago |
 | 2 | [強到離譜！花16分鐘用Claude Code打造你的第一個AI Agent領先99%的人！一行程式碼都不用寫，從入門到進階到核心技巧一次掌握！](https://www.youtube.com/watch?v=eaS2dMuvSJ8) | 3 weeks ago |
 | 3 | [Anthropic推出Claude 2.0！18分鐘快速上手 5 個真正能改變你工作方式的新功能，從入門到專業手把手教你，看完比 99% 的人更會用 Claude！](https://www.youtube.com/watch?v=mLSQ-jE6nF0) | 1 month ago |
 | 4 | [一個人20分鐘跑通 AI 短漫劇製作全流程！人物一致性搞定，50集系列連續劇也能做！最全最細 AI 真人短劇保姆級教程，從入門到精通實現商業變現！](https://www.youtube.com/watch?v=hzdPM1PcG3Q) | 1 month ago |
@@ -19,17 +19,17 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [OpenAI強勢回歸！GPT-6.3 Astra比想像中強太多了！](https://www.youtube.com/watch?v=50axxQnpi3A) | 2 days ago |
-| 2 | [ChatGPT Dots 新手教學，15 分鐘學會！](https://www.youtube.com/watch?v=m-rrJG0hk_Y) | 1 week ago |
-| 3 | [短時間用 AI 學會任何事\|五步打造 AI 學習系統](https://www.youtube.com/watch?v=ezpYYR1DMoE) | 2 weeks ago |
-| 4 | [李廠長 AI 實戰圈：正式招募！](https://www.youtube.com/watch?v=H8dhMPSvqcU) | 2 weeks ago |
-| 5 | [黃仁勳回歸，用 AI 的人要看懂這 4 件事！](https://www.youtube.com/watch?v=s6ipyvV2kNE) | 3 weeks ago |
+| 1 | [ChatGPT Skydive: 開口就讓 AI 幫你操作電腦！6 個案例一次看懂！](https://www.youtube.com/watch?v=9qDcLgXUzlI) | Today |
+| 2 | [OpenAI強勢回歸！GPT-6.3 Astra比想像中強太多了！](https://www.youtube.com/watch?v=50axxQnpi3A) | 3 days ago |
+| 3 | [ChatGPT Dots 新手教學，15 分鐘學會！](https://www.youtube.com/watch?v=m-rrJG0hk_Y) | 1 week ago |
+| 4 | [短時間用 AI 學會任何事\|五步打造 AI 學習系統](https://www.youtube.com/watch?v=ezpYYR1DMoE) | 2 weeks ago |
+| 5 | [李廠長 AI 實戰圈：正式招募！](https://www.youtube.com/watch?v=H8dhMPSvqcU) | 2 weeks ago |
 
 ### 我想用Ai賺錢 · [@我想用Ai賺錢](https://www.youtube.com/@%E6%88%91%E6%83%B3%E7%94%A8Ai%E8%B3%BA%E9%8C%A2/videos)
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [一句話叫 ChatGPT 操控 Mac！Skydive 點開通？點解我唔敢長開？](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 2 days ago |
+| 1 | [一句話叫 ChatGPT 操控 Mac！Skydive 點開通？點解我唔敢長開？](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 3 days ago |
 | 2 | [Meta Muse 正式登陸香港！免費領 10 億點數，我可以退訂 Grokbot 未？#廣東話 #MetaMuse #AIAgent #我想用AI賺錢 #香港AI #AI教學 #Muse新手教學](https://www.youtube.com/watch?v=QiDQe_OeYfk) | 1 week ago |
 | 3 | [我用一隊 AI 員工，幫自己間公司整咗個 App！\|Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App](https://www.youtube.com/watch?v=CeSD-H-lGGI) | 2 weeks ago |
 | 4 | [Google Antigravity 香港終於正式用到！開通教學\|US$300 迎新額度點用？Gemini 4 四款模型點揀？#GoogleAntigravity #Gemini4 #廣東話](https://www.youtube.com/watch?v=ZIO-neguXwE) | 1 month ago |
@@ -39,21 +39,21 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍](https://www.youtube.com/watch?v=LAtEqtzBe9w) | 2 days ago |
-| 2 | [餐廳 CCTV 變身月費 $36「AI 店長」？實測 Gemini Decision 2：分析菜單、排隊、執枱](https://www.youtube.com/watch?v=FsqY1aozjDY) | 3 days ago |
-| 3 | [Nano Banana 3 拆圖層實測：平面圖變 Photoshop 圖層，比 Canva 更好用？Gemini 網頁版修圖教學](https://www.youtube.com/watch?v=7N4_NFe6vjI) | 5 days ago |
-| 4 | [AI 平咗 84%，點解張單反而貴咗？一次睇明 AI Agent、Cache 同記憶體大戰](https://www.youtube.com/watch?v=3dJrQJ3i7Dw) | 6 days ago |
+| 1 | [「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍](https://www.youtube.com/watch?v=LAtEqtzBe9w) | 3 days ago |
+| 2 | [餐廳 CCTV 變身月費 $36「AI 店長」？實測 Gemini Decision 2：分析菜單、排隊、執枱](https://www.youtube.com/watch?v=FsqY1aozjDY) | 4 days ago |
+| 3 | [Nano Banana 3 拆圖層實測：平面圖變 Photoshop 圖層，比 Canva 更好用？Gemini 網頁版修圖教學](https://www.youtube.com/watch?v=7N4_NFe6vjI) | 6 days ago |
+| 4 | [AI 平咗 84%，點解張單反而貴咗？一次睇明 AI Agent、Cache 同記憶體大戰](https://www.youtube.com/watch?v=3dJrQJ3i7Dw) | 1 week ago |
 | 5 | [Claude 為何要做 Office 和 App Store？拆解 Anthropic 的「活軟件」盤算](https://www.youtube.com/watch?v=HGR-X8AuSzQ) | 1 week ago |
 
 ### PAPAYA 電腦教室 · [@papayaclass](https://www.youtube.com/@papayaclass/videos)
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！](https://www.youtube.com/watch?v=TlNiTEpCQvc) | 1 week ago |
-| 2 | [【全民 AI 手冊】寫給一般人的 Claude 新手教學：30 分鐘完整功能解說，徹底改寫上班族的日常！](https://www.youtube.com/watch?v=l4sulk9jxGk) | 3 weeks ago |
-| 3 | [最強免費音訊軟體 Audacity 4.0 大改版：老牌免費神器徹底重生，現在好用到不像免費的！](https://www.youtube.com/watch?v=FckfSD6Y3Zs) | 1 month ago |
-| 4 | [為什麼一堆人在瘋 Grok Bot？全網公認最簡單又好玩的 AI 助理，輕鬆組建你專屬的數位分身小隊！](https://www.youtube.com/watch?v=hJdEb0N_0sc) | 2 months ago |
-| 5 | [免 AI 訂閱！用 Excel 輕鬆實現自動化！Power Query 手把手基礎教學，一鍵自動清理所有雜亂資料！](https://www.youtube.com/watch?v=3nuFa5yEvvQ) | 2 months ago |
+| 1 | [從入門到精通的 Muse 教學！避開隱私地雷加上進階實戰技巧，讓你安心把 Muse 用到極致！](https://www.youtube.com/watch?v=hpnsGbbGdXs) | Today |
+| 2 | [Google 條款沒明說的真相：同一封 Gmail 換個入口問 AI，竟直接拿去訓練模型還推廣告！趕快手刀去改設定！](https://www.youtube.com/watch?v=TlNiTEpCQvc) | 1 week ago |
+| 3 | [【全民 AI 手冊】寫給一般人的 Claude 新手教學：30 分鐘完整功能解說，徹底改寫上班族的日常！](https://www.youtube.com/watch?v=l4sulk9jxGk) | 3 weeks ago |
+| 4 | [最強免費音訊軟體 Audacity 4.0 大改版：老牌免費神器徹底重生，現在好用到不像免費的！](https://www.youtube.com/watch?v=FckfSD6Y3Zs) | 1 month ago |
+| 5 | [為什麼一堆人在瘋 Grok Bot？全網公認最簡單又好玩的 AI 助理，輕鬆組建你專屬的數位分身小隊！](https://www.youtube.com/watch?v=hJdEb0N_0sc) | 2 months ago |
 
 ### JayLuxAI | AI 自動化 · [@JayLuxAI](https://www.youtube.com/@JayLuxAI/videos)
 
@@ -69,7 +69,7 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [不用拍也不用剪！82 張貓咪照變成卡點短影音\|Antigravity ＋ Nano Banana 3 AI 教學 \|泛科學院](https://www.youtube.com/watch?v=mIFW4WcNx8Q) | 3 days ago |
+| 1 | [不用拍也不用剪！82 張貓咪照變成卡點短影音\|Antigravity ＋ Nano Banana 3 AI 教學 \|泛科學院](https://www.youtube.com/watch?v=mIFW4WcNx8Q) | 4 days ago |
 | 2 | [同樣天天用 AI 為什麼有人越用越強、有人越用越笨？](https://www.youtube.com/watch?v=JNNAp_G_fO4) | 1 week ago |
 | 3 | [90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！](https://www.youtube.com/watch?v=9QDRVR-TGLU) | 2 weeks ago |
 | 4 | [為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？](https://www.youtube.com/watch?v=rurFPRaojdE) | 3 weeks ago |
@@ -79,11 +79,11 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [Cursor改名Grok Build！2026 Cursor AI最新工作流教程：Rules/Skills/MCP/Hooks防坑](https://www.youtube.com/watch?v=6nK6ewkti0M) | Today |
-| 2 | [睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度](https://www.youtube.com/watch?v=-WVNwcl1wRM) | 1 day ago |
-| 3 | [Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战](https://www.youtube.com/watch?v=DvIrxlswkxc) | 2 days ago |
-| 4 | [Claude Code 代码审查 /eval-builder 实测教程](https://www.youtube.com/watch?v=YzRgr-pETBk) | 4 days ago |
-| 5 | [Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）](https://www.youtube.com/watch?v=27h5cTnSNi0) | 6 days ago |
+| 1 | [睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度](https://www.youtube.com/watch?v=-WVNwcl1wRM) | 2 days ago |
+| 2 | [Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战](https://www.youtube.com/watch?v=DvIrxlswkxc) | 3 days ago |
+| 3 | [Claude Code 代码审查 /eval-builder 实测教程](https://www.youtube.com/watch?v=YzRgr-pETBk) | 5 days ago |
+| 4 | [Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）](https://www.youtube.com/watch?v=27h5cTnSNi0) | 1 week ago |
+| 5 | [Google Flow 2026 最新完整教程：零代码跑通 Omni 1 2 Flash（双图锁角色 + 15秒长镜 + 对话改视频 + 4K超分）](https://www.youtube.com/watch?v=IlSsk4KPgT8) | 1 week ago |
 
 ---
 
