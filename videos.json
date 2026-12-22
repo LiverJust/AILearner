@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 18:52 HKT",
+  "last_updated": "2026-12-23 05:07 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -35,7 +35,7 @@
           "is_new_today": false
         },
         {
-          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片...",
+          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片紅利，早用早贏！",
           "url": "https://www.youtube.com/watch?v=v7UUfn7JQNk",
           "published": "2026-10-17",
           "age": "2 months ago",
@@ -133,6 +133,13 @@
       "url": "https://www.youtube.com/@ompshek/videos",
       "videos": [
         {
+          "title": "當機械人識得執起人類工具：拆解 Robot Economy 點樣令萬物變平",
+          "url": "https://www.youtube.com/watch?v=OSOnYkMt5uk",
+          "published": "2026-12-22",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
           "title": "越多 Agent 分工，反而更差 | 2027 大趨勢：Agent Cloud",
           "url": "https://www.youtube.com/watch?v=wSzIJtcvCmQ",
           "published": "2026-12-21",
@@ -157,13 +164,6 @@
           "title": "Nano Banana 3 拆圖層實測：平面圖變 Photoshop 圖層，比 Canva 更好用？Gemini 網頁版修圖教學",
           "url": "https://www.youtube.com/watch?v=7N4_NFe6vjI",
           "published": "2026-12-15",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "AI 平咗 84%，點解張單反而貴咗？一次睇明 AI Agent、Cache 同記憶體大戰",
-          "url": "https://www.youtube.com/watch?v=3dJrQJ3i7Dw",
-          "published": "2026-12-14",
           "age": "1 week ago",
           "is_new_today": false
         }
@@ -259,6 +259,20 @@
       "url": "https://www.youtube.com/@panscischool/featured",
       "videos": [
         {
+          "title": "拔掉網路就安全？中國 AI 地端模型實測：LM Studio 五個安全檢查｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=MHMRbnPSIT4",
+          "published": "2026-12-22",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "Google Antigravity 零恐懼介面速成：額度怎麼算、繁中介面怎麼設｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=DYKOxl1stmc",
+          "published": "2026-12-17",
+          "age": "5 days ago",
+          "is_new_today": false
+        },
+        {
           "title": "不用拍也不用剪！82 張貓咪照變成卡點短影音｜Antigravity ＋ Nano Banana 3 AI 教學 ｜泛科學院",
           "url": "https://www.youtube.com/watch?v=mIFW4WcNx8Q",
           "published": "2026-12-17",
@@ -266,7 +280,7 @@
           "is_new_today": false
         },
         {
-          "title": "同樣天天用 AI 為什麼有人越用越強、有人越用越笨？",
+          "title": "同樣天天用 AI  為什麼有人越用越強、有人越用越笨？",
           "url": "https://www.youtube.com/watch?v=JNNAp_G_fO4",
           "published": "2026-12-10",
           "age": "1 week ago",
@@ -277,20 +291,6 @@
           "url": "https://www.youtube.com/watch?v=9QDRVR-TGLU",
           "published": "2026-12-03",
           "age": "2 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？",
-          "url": "https://www.youtube.com/watch?v=rurFPRaojdE",
-          "published": "2026-11-26",
-          "age": "3 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Gemini 黑五優惠半價大放送！Carbon、Hydrogen 到底好不好用？",
-          "url": "https://www.youtube.com/watch?v=NTmbr0LoZiY",
-          "published": "2026-11-17",
-          "age": "1 month ago",
           "is_new_today": false
         }
       ]
