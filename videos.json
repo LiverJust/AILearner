@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24 19:00 HKT",
+  "last_updated": "2026-12-25 04:54 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -53,7 +53,7 @@
           "url": "https://www.youtube.com/watch?v=7X5PCYYqAtA",
           "published": "2026-12-24",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "ChatGPT Skydive 真的太疯狂了！彻底改变了我们使用电脑的方式！",
@@ -95,7 +95,7 @@
           "url": "https://www.youtube.com/watch?v=zixLTzEfY7A",
           "published": "2026-12-24",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "ChatGPT 6.3 剪片 × Seedance 2.6：足不出戶用AI拍出港味微電影！#Seedance26 #ChatGPT剪片 #AI微電影 #higgsfieldai #廣東話 #香港AI",
@@ -105,7 +105,7 @@
           "is_new_today": false
         },
         {
-          "title": "一句話叫 ChatGPT 操控 Mac！Skydive 點開通？點解我唔敢長開？",
+          "title": "ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用",
           "url": "https://www.youtube.com/watch?v=1MJNb4kUDdA",
           "published": "2026-12-18",
           "age": "6 days ago",
@@ -133,6 +133,13 @@
       "url": "https://www.youtube.com/@ompshek/videos",
       "videos": [
         {
+          "title": "AI 時代點解要靠 1950 年代磁帶？拆解 Fujifilm 擴產五倍背後嘅物理、斷貨同安全真相",
+          "url": "https://www.youtube.com/watch?v=K0xYvLkJX6w",
+          "published": "2026-12-24",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
           "title": "當 AI 唔再講人話，人類仲監管到佢嗎？",
           "url": "https://www.youtube.com/watch?v=olhW017PNU4",
           "published": "2026-12-23",
@@ -158,13 +165,6 @@
           "url": "https://www.youtube.com/watch?v=LAtEqtzBe9w",
           "published": "2026-12-18",
           "age": "6 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "餐廳 CCTV 變身月費 $36「AI 店長」？實測 Gemini Decision 2：分析菜單、排隊、執枱",
-          "url": "https://www.youtube.com/watch?v=FsqY1aozjDY",
-          "published": "2026-12-17",
-          "age": "1 week ago",
           "is_new_today": false
         }
       ]

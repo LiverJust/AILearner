@@ -3,7 +3,7 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-24 19:00 HKT*
+*Last updated: 2026-12-25 04:54 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
@@ -31,7 +31,7 @@
 |---|-------|-----|
 | 1 | [Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作](https://www.youtube.com/watch?v=zixLTzEfY7A) | Today |
 | 2 | [ChatGPT 6.3 剪片 × Seedance 2.6：足不出戶用AI拍出港味微電影！#Seedance26 #ChatGPT剪片 #AI微電影 #higgsfieldai #廣東話 #香港AI](https://www.youtube.com/watch?v=RC5uqLD0vJk) | 3 days ago |
-| 3 | [一句話叫 ChatGPT 操控 Mac！Skydive 點開通？點解我唔敢長開？](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 6 days ago |
+| 3 | [ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 6 days ago |
 | 4 | [Meta Muse 正式登陸香港！免費領 10 億點數，我可以退訂 Grokbot 未？#廣東話 #MetaMuse #AIAgent #我想用AI賺錢 #香港AI #AI教學 #Muse新手教學](https://www.youtube.com/watch?v=QiDQe_OeYfk) | 1 week ago |
 | 5 | [我用一隊 AI 員工，幫自己間公司整咗個 App！\|Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App](https://www.youtube.com/watch?v=CeSD-H-lGGI) | 2 weeks ago |
 
@@ -39,11 +39,11 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [當 AI 唔再講人話，人類仲監管到佢嗎？](https://www.youtube.com/watch?v=olhW017PNU4) | 1 day ago |
-| 2 | [拆解 Robot Economy 點樣令萬物變平 \| 牛肉麵只賣 6 元，連續出餐最快 48 秒](https://www.youtube.com/watch?v=OSOnYkMt5uk) | 2 days ago |
-| 3 | [越多 Agent 分工，反而更差 \| 2027 大趨勢：Agent Cloud](https://www.youtube.com/watch?v=wSzIJtcvCmQ) | 3 days ago |
-| 4 | [「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍](https://www.youtube.com/watch?v=LAtEqtzBe9w) | 6 days ago |
-| 5 | [餐廳 CCTV 變身月費 $36「AI 店長」？實測 Gemini Decision 2：分析菜單、排隊、執枱](https://www.youtube.com/watch?v=FsqY1aozjDY) | 1 week ago |
+| 1 | [AI 時代點解要靠 1950 年代磁帶？拆解 Fujifilm 擴產五倍背後嘅物理、斷貨同安全真相](https://www.youtube.com/watch?v=K0xYvLkJX6w) | Today |
+| 2 | [當 AI 唔再講人話，人類仲監管到佢嗎？](https://www.youtube.com/watch?v=olhW017PNU4) | 1 day ago |
+| 3 | [拆解 Robot Economy 點樣令萬物變平 \| 牛肉麵只賣 6 元，連續出餐最快 48 秒](https://www.youtube.com/watch?v=OSOnYkMt5uk) | 2 days ago |
+| 4 | [越多 Agent 分工，反而更差 \| 2027 大趨勢：Agent Cloud](https://www.youtube.com/watch?v=wSzIJtcvCmQ) | 3 days ago |
+| 5 | [「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍](https://www.youtube.com/watch?v=LAtEqtzBe9w) | 6 days ago |
 
 ### PAPAYA 電腦教室 · [@papayaclass](https://www.youtube.com/@papayaclass/videos)
 
