@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-25 19:11 HKT",
+  "last_updated": "2026-12-26 04:57 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -35,7 +35,7 @@
           "is_new_today": false
         },
         {
-          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片...",
+          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片紅利，早用早贏！",
           "url": "https://www.youtube.com/watch?v=v7UUfn7JQNk",
           "published": "2026-10-17",
           "age": "2 months ago",
@@ -91,7 +91,7 @@
       "url": "https://www.youtube.com/@%E6%88%91%E6%83%B3%E7%94%A8Ai%E8%B3%BA%E9%8C%A2/videos",
       "videos": [
         {
-          "title": "Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作",
+          "title": "Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作 ",
           "url": "https://www.youtube.com/watch?v=zixLTzEfY7A",
           "published": "2026-12-24",
           "age": "1 day ago",
@@ -105,9 +105,16 @@
           "is_new_today": false
         },
         {
-          "title": "ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用",
+          "title": "ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用 ",
           "url": "https://www.youtube.com/watch?v=1MJNb4kUDdA",
           "published": "2026-12-18",
+          "age": "1 week ago",
+          "is_new_today": false
+        },
+        {
+          "title": "Antigravity：香港人專用 5 大 Skills＋外掛，解鎖更多實用功能！ #廣東話 #antigravity #AI教學 #AI祕技 #aitips",
+          "url": "https://www.youtube.com/watch?v=_UXmzIDCVbQ",
+          "published": "2026-12-17",
           "age": "1 week ago",
           "is_new_today": false
         },
@@ -116,13 +123,6 @@
           "url": "https://www.youtube.com/watch?v=QiDQe_OeYfk",
           "published": "2026-12-12",
           "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "我用一隊 AI 員工，幫自己間公司整咗個 App！｜Atoms 實測 #atoms #vibecoding #seedance25 #香港AI #atoms #廣東話 #AI教學 #AI整App",
-          "url": "https://www.youtube.com/watch?v=CeSD-H-lGGI",
-          "published": "2026-12-04",
-          "age": "3 weeks ago",
           "is_new_today": false
         }
       ]
@@ -259,6 +259,20 @@
       "url": "https://www.youtube.com/@panscischool/featured",
       "videos": [
         {
+          "title": "當同事也想成為 AI 爆紅短影音主角",
+          "url": "https://www.youtube.com/watch?v=s9q8e6wTOR8",
+          "published": "2026-12-25",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "AI 爆紅短影音到底要怎樣製作？",
+          "url": "https://www.youtube.com/watch?v=LK32KfZyPS4",
+          "published": "2026-12-25",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
           "title": "拔掉網路就安全？中國 AI 地端模型實測：LM Studio 五個安全檢查｜泛科學院",
           "url": "https://www.youtube.com/watch?v=MHMRbnPSIT4",
           "published": "2026-12-22",
@@ -266,31 +280,17 @@
           "is_new_today": false
         },
         {
-          "title": "不用拍也不用剪！82 張貓咪照變成卡點短影音｜Antigravity ＋ Nano Banana 3 AI 教學 ｜泛科學院",
-          "url": "https://www.youtube.com/watch?v=mIFW4WcNx8Q",
+          "title": "Google Antigravity 零恐懼介面速成：額度怎麼算、繁中介面怎麼設｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=DYKOxl1stmc",
           "published": "2026-12-17",
           "age": "1 week ago",
           "is_new_today": false
         },
         {
-          "title": "同樣天天用 AI 為什麼有人越用越強、有人越用越笨？",
-          "url": "https://www.youtube.com/watch?v=JNNAp_G_fO4",
-          "published": "2026-12-10",
-          "age": "2 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！",
-          "url": "https://www.youtube.com/watch?v=9QDRVR-TGLU",
-          "published": "2026-12-03",
-          "age": "3 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？",
-          "url": "https://www.youtube.com/watch?v=rurFPRaojdE",
-          "published": "2026-11-26",
-          "age": "4 weeks ago",
+          "title": "不用拍也不用剪！82 張貓咪照變成卡點短影音｜Antigravity ＋ Nano Banana 3 AI 教學 ｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=mIFW4WcNx8Q",
+          "published": "2026-12-17",
+          "age": "1 week ago",
           "is_new_today": false
         }
       ]
@@ -300,6 +300,27 @@
       "handle": "@YAHAClass",
       "url": "https://www.youtube.com/@YAHAClass/featured",
       "videos": [
+        {
+          "title": "Claude Projects 2.0 血坑警告！这 5 个设置不改，烧额度还丢代码 #claudecode",
+          "url": "https://www.youtube.com/watch?v=IUnyPIjfA7M",
+          "published": "2026-12-25",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "Claude Code Projects 2 0 全攻略：一条消息跑 3 条云端线程，Opus 5 6 实测 + 5 大避坑",
+          "url": "https://www.youtube.com/watch?v=UXdHr8Rw5Oc",
+          "published": "2026-12-25",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "Google Antigravity 装前必看！别买 Plus 别开 Turbo，30 秒看懂免费新模型",
+          "url": "https://www.youtube.com/watch?v=88L4_3rXVgA",
+          "published": "2026-12-23",
+          "age": "2 days ago",
+          "is_new_today": false
+        },
         {
           "title": "Google Antigravity 完整新手教程：35 分钟跑通反重力 App + CLI（免费 Gemini Helium + 避坑） 数字人版",
           "url": "https://www.youtube.com/watch?v=D-7EKmATKDk",
@@ -312,27 +333,6 @@
           "url": "https://www.youtube.com/watch?v=-WVNwcl1wRM",
           "published": "2026-12-19",
           "age": "6 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战",
-          "url": "https://www.youtube.com/watch?v=DvIrxlswkxc",
-          "published": "2026-12-18",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Claude Code 代码审查 /eval-builder 实测教程",
-          "url": "https://www.youtube.com/watch?v=YzRgr-pETBk",
-          "published": "2026-12-16",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Orca 完整教程：Claude Code + Codex 多 Agent 并行实战（7 大模块 + Worktree 隔离）",
-          "url": "https://www.youtube.com/watch?v=27h5cTnSNi0",
-          "published": "2026-12-14",
-          "age": "1 week ago",
           "is_new_today": false
         }
       ]
