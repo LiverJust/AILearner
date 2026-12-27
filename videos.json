@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 18:46 HKT",
+  "last_updated": "2026-12-28 04:14 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -95,7 +95,7 @@
           "url": "https://www.youtube.com/watch?v=QjwIcxEyTKU",
           "published": "2026-12-27",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作",
