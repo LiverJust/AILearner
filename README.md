@@ -3,7 +3,7 @@
 <!-- YOUTUBE_TRACKER_START -->
 ## 📺 AI Learning Video Tracker
 
-*Last updated: 2026-12-29 08:19 HKT*
+*Last updated: 2026-12-29 19:47 HKT*
 
 ### 孔老師AI研習社 · [@Teacher_Kong](https://www.youtube.com/@Teacher_Kong/videos)
 
@@ -13,7 +13,7 @@
 | 2 | [強到離譜！花16分鐘用Claude Code打造你的第一個AI Agent領先99%的人！一行程式碼都不用寫，從入門到進階到核心技巧一次掌握！](https://www.youtube.com/watch?v=eaS2dMuvSJ8) | 1 month ago |
 | 3 | [Anthropic推出Claude 2.0！18分鐘快速上手 5 個真正能改變你工作方式的新功能，從入門到專業手把手教你，看完比 99% 的人更會用 Claude！](https://www.youtube.com/watch?v=mLSQ-jE6nF0) | 1 month ago |
 | 4 | [一個人20分鐘跑通 AI 短漫劇製作全流程！人物一致性搞定，50集系列連續劇也能做！最全最細 AI 真人短劇保姆級教程，從入門到精通實現商業變現！](https://www.youtube.com/watch?v=hzdPM1PcG3Q) | 1 month ago |
-| 5 | [如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片紅利，早用早贏！](https://www.youtube.com/watch?v=v7UUfn7JQNk) | 2 months ago |
+| 5 | [如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片...](https://www.youtube.com/watch?v=v7UUfn7JQNk) | 2 months ago |
 
 ### 李厂长来了 · [@lichangzhanglaile](https://www.youtube.com/@lichangzhanglaile/videos)
 
@@ -30,10 +30,10 @@
 | # | Title | Age |
 |---|-------|-----|
 | 1 | [ChatGPT Astra 6.3 VS Claude Opus 5.6: 誰是2027年最佳AI大導演？將香蕉都拍出奢侈品廣告 #ChatGPT #AI廣告 #廣東話 #香港AI教學 #香港AI](https://www.youtube.com/watch?v=QjwIcxEyTKU) | 2 days ago |
-| 2 | [Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作 ](https://www.youtube.com/watch?v=zixLTzEfY7A) | 5 days ago |
+| 2 | [Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作](https://www.youtube.com/watch?v=zixLTzEfY7A) | 5 days ago |
 | 3 | [ChatGPT 6.3 剪片 × Seedance 2.6：足不出戶用AI拍出港味微電影！#Seedance26 #ChatGPT剪片 #AI微電影 #higgsfieldai #廣東話 #香港AI](https://www.youtube.com/watch?v=RC5uqLD0vJk) | 1 week ago |
-| 4 | [ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用 ](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 1 week ago |
-| 5 | [Antigravity：香港人專用 5 大 Skills＋外掛，解鎖更多實用功能！ #廣東話 #antigravity #AI教學 #AI祕技 #aitips](https://www.youtube.com/watch?v=_UXmzIDCVbQ) | 1 week ago |
+| 4 | [ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用](https://www.youtube.com/watch?v=1MJNb4kUDdA) | 1 week ago |
+| 5 | [Meta Muse 正式登陸香港！免費領 10 億點數，我可以退訂 Grokbot 未？#廣東話 #MetaMuse #AIAgent #我想用AI賺錢 #香港AI #AI教學 #Muse新手教學](https://www.youtube.com/watch?v=QiDQe_OeYfk) | 2 weeks ago |
 
 ### 阿石OMP · [@ompshek](https://www.youtube.com/@ompshek/videos)
 
@@ -43,7 +43,7 @@
 | 2 | [當 AI 唔再講人話，人類仲監管到佢嗎？](https://www.youtube.com/watch?v=olhW017PNU4) | 6 days ago |
 | 3 | [拆解 Robot Economy 點樣令萬物變平 \| 牛肉麵只賣 6 元，連續出餐最快 48 秒](https://www.youtube.com/watch?v=OSOnYkMt5uk) | 1 week ago |
 | 4 | [越多 Agent 分工，反而更差 \| 2027 大趨勢：Agent Cloud](https://www.youtube.com/watch?v=wSzIJtcvCmQ) | 1 week ago |
-| 5 | [OpenAI 急停實驗模型 EIM1：AI 代理自造「女兒」兼辦虛擬婚禮 #Shorts](https://www.youtube.com/watch?v=iRTggiiPpa4) | 1 week ago |
+| 5 | [「Agent Economy」，近 3 個月經 AI Agent 上網消費額暴升 115 倍](https://www.youtube.com/watch?v=LAtEqtzBe9w) | 1 week ago |
 
 ### PAPAYA 電腦教室 · [@papayaclass](https://www.youtube.com/@papayaclass/videos)
 
@@ -69,21 +69,21 @@
 
 | # | Title | Age |
 |---|-------|-----|
-| 1 | [都 2026 年底了，還有誰在手搓 AI 影片？](https://www.youtube.com/watch?v=Hpq_AEoULxw) | 3 days ago |
-| 2 | [當同事也想成為 AI 爆紅短影音主角](https://www.youtube.com/watch?v=s9q8e6wTOR8) | 4 days ago |
-| 3 | [AI 爆紅短影音到底要怎樣製作？](https://www.youtube.com/watch?v=LK32KfZyPS4) | 4 days ago |
-| 4 | [拔掉網路就安全？中國 AI 地端模型實測：LM Studio 五個安全檢查\|泛科學院](https://www.youtube.com/watch?v=MHMRbnPSIT4) | 1 week ago |
-| 5 | [Google Antigravity 零恐懼介面速成：額度怎麼算、繁中介面怎麼設\|泛科學院](https://www.youtube.com/watch?v=DYKOxl1stmc) | 1 week ago |
+| 1 | [拔掉網路就安全？中國 AI 地端模型實測：LM Studio 五個安全檢查\|泛科學院](https://www.youtube.com/watch?v=MHMRbnPSIT4) | 1 week ago |
+| 2 | [不用拍也不用剪！82 張貓咪照變成卡點短影音\|Antigravity ＋ Nano Banana 3 AI 教學 \|泛科學院](https://www.youtube.com/watch?v=mIFW4WcNx8Q) | 1 week ago |
+| 3 | [同樣天天用 AI 為什麼有人越用越強、有人越用越笨？](https://www.youtube.com/watch?v=JNNAp_G_fO4) | 2 weeks ago |
+| 4 | [90% 用戶不知道！Google 隱藏神器 Antigravity：獨立額度不用搶，10 分鐘自動剪片＋上字幕＋做選題實測！](https://www.youtube.com/watch?v=9QDRVR-TGLU) | 3 weeks ago |
+| 5 | [為何Claude、ChatGPT都怕它？ Artificial Analysis 排行榜測什麼？](https://www.youtube.com/watch?v=rurFPRaojdE) | 1 month ago |
 
 ### YAHA学堂 · [@YAHAClass](https://www.youtube.com/@YAHAClass/featured)
 
 | # | Title | Age |
 |---|-------|-----|
 | 1 | [Google Antigravity 视频剪辑完整教程：零 PR 搭风格克隆工厂，5.6 秒出片（免费额度真相 + 避坑）](https://www.youtube.com/watch?v=kLTAavmj9U8) | 3 days ago |
-| 2 | [Google Antigravity 装前必看！别买 Plus 别开 Turbo，30 秒看懂免费新模型](https://www.youtube.com/watch?v=88L4_3rXVgA) | 6 days ago |
-| 3 | [Google Antigravity 完整新手教程：35 分钟跑通反重力 App + CLI（免费 Gemini Helium + 避坑） 数字人版](https://www.youtube.com/watch?v=D-7EKmATKDk) | 6 days ago |
-| 4 | [睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度](https://www.youtube.com/watch?v=-WVNwcl1wRM) | 1 week ago |
-| 5 | [Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战](https://www.youtube.com/watch?v=DvIrxlswkxc) | 1 week ago |
+| 2 | [Google Antigravity 完整新手教程：35 分钟跑通反重力 App + CLI（免费 Gemini Helium + 避坑） 数字人版](https://www.youtube.com/watch?v=D-7EKmATKDk) | 6 days ago |
+| 3 | [睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度](https://www.youtube.com/watch?v=-WVNwcl1wRM) | 1 week ago |
+| 4 | [Fish Audio Drama 3：Claude Code 说台湾腔还会叹气！Hooks 情绪语音实战](https://www.youtube.com/watch?v=DvIrxlswkxc) | 1 week ago |
+| 5 | [Claude Code 代码审查 /eval-builder 实测教程](https://www.youtube.com/watch?v=YzRgr-pETBk) | 1 week ago |
 
 ---
 
