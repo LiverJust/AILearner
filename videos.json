@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01 19:55 HKT",
+  "last_updated": "2027-01-02 05:51 HKT",
   "channels": [
     {
       "name": "孔老師AI研習社",
@@ -35,7 +35,7 @@
           "is_new_today": false
         },
         {
-          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片...",
+          "title": "如何使用 Opus 5.5 製作酷炫的動態設計？5 個案例從動態圖像Showreel做到長影片自動補動畫！完整動態影片製作教學，手把手帶你做，看完就能直接用！這波 AI 影片紅利，早用早贏！",
           "url": "https://www.youtube.com/watch?v=v7UUfn7JQNk",
           "published": "2026-10-17",
           "age": "2 months ago",
@@ -91,38 +91,38 @@
       "url": "https://www.youtube.com/@%E6%88%91%E6%83%B3%E7%94%A8Ai%E8%B3%BA%E9%8C%A2/videos",
       "videos": [
         {
+          "title": "同AI講過一次就永遠記得？Memory限制你要知",
+          "url": "https://www.youtube.com/watch?v=vd2j39Kpw-o",
+          "published": "2027-01-01",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "唔好暫停！你睇得出呢條AI廣告有咩穿崩位？👀 #AI剪片 #AI拍片 #剪片技巧 #ChatGPT #ClaudeAI #Shorts  #香港ai #廣東話 #AI拍片",
+          "url": "https://www.youtube.com/watch?v=Y2ksD32PAlU",
+          "published": "2026-12-31",
+          "age": "1 day ago",
+          "is_new_today": false
+        },
+        {
+          "title": "仲逐段複製文件畀AI？MCP點連接工具？",
+          "url": "https://www.youtube.com/watch?v=RtWnEKATJxw",
+          "published": "2026-12-30",
+          "age": "2 days ago",
+          "is_new_today": false
+        },
+        {
+          "title": "ChatGPT VS Claude！同樣5張相，邊個可以將香蕉拍成奢侈品？🍌 #ChatGPT #ClaudeAI #AI拍片 #MuseVideo2 #香港廣告 #我想用AI賺錢 #AI拍片",
+          "url": "https://www.youtube.com/watch?v=QNox1rHLCFo",
+          "published": "2026-12-29",
+          "age": "3 days ago",
+          "is_new_today": false
+        },
+        {
           "title": "ChatGPT Astra 6.3 VS Claude Opus 5.6: 誰是2027年最佳AI大導演？將香蕉都拍出奢侈品廣告 #ChatGPT #AI廣告 #廣東話 #香港AI教學 #香港AI",
           "url": "https://www.youtube.com/watch?v=QjwIcxEyTKU",
           "published": "2026-12-27",
           "age": "5 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Claude Opus 5.6 X Muse Video 2: 由零示範 - 新手最容易做的不露臉頻道教學 #AI副業 #Musevideo2 #opus56 #廣東話 #香港AI #ai影片製作",
-          "url": "https://www.youtube.com/watch?v=zixLTzEfY7A",
-          "published": "2026-12-24",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "ChatGPT 6.3 剪片 × Seedance 2.6：足不出戶用AI拍出港味微電影！#Seedance26 #ChatGPT剪片 #AI微電影 #higgsfieldai #廣東話 #香港AI",
-          "url": "https://www.youtube.com/watch?v=RC5uqLD0vJk",
-          "published": "2026-12-21",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "ChatGPT Skydive：全新工具，用口講即可操控電腦！但點解我唔敢長開？ #廣東話 #香港AI #ai應用",
-          "url": "https://www.youtube.com/watch?v=1MJNb4kUDdA",
-          "published": "2026-12-18",
-          "age": "2 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Meta Muse 正式登陸香港！免費領 10 億點數，我可以退訂 Grokbot 未？#廣東話 #MetaMuse #AIAgent #我想用AI賺錢 #香港AI #AI教學 #Muse新手教學",
-          "url": "https://www.youtube.com/watch?v=QiDQe_OeYfk",
-          "published": "2026-12-12",
-          "age": "2 weeks ago",
           "is_new_today": false
         }
       ]
@@ -132,6 +132,13 @@
       "handle": "@ompshek",
       "url": "https://www.youtube.com/@ompshek/videos",
       "videos": [
+        {
+          "title": "2027 AI 七大預測：手機接管、AI 代你網購、API 實名制到機械人同 UBI",
+          "url": "https://www.youtube.com/watch?v=iMEuhl8ii5Q",
+          "published": "2027-01-01",
+          "age": "Today",
+          "is_new_today": false
+        },
         {
           "title": "AI 到底發生過什麼事？ 2026 年度大盤點： 24 小時雲端 AI 員工、決策模型、Skydive",
           "url": "https://www.youtube.com/watch?v=GjMW2UFf40c",
@@ -159,13 +166,6 @@
           "published": "2026-12-22",
           "age": "1 week ago",
           "is_new_today": false
-        },
-        {
-          "title": "越多 Agent 分工，反而更差 | 2027 大趨勢：Agent Cloud",
-          "url": "https://www.youtube.com/watch?v=wSzIJtcvCmQ",
-          "published": "2026-12-21",
-          "age": "1 week ago",
-          "is_new_today": false
         }
       ]
     },
@@ -179,7 +179,7 @@
           "url": "https://www.youtube.com/watch?v=KkILXS70dpg",
           "published": "2027-01-01",
           "age": "Today",
-          "is_new_today": true
+          "is_new_today": false
         },
         {
           "title": "許多人都沒發現的 iPhone 內建神功能！隱藏版免費文件掃描神器，連 OCR 文字辨識與電子簽名都能一次搞定！",
@@ -259,6 +259,20 @@
       "url": "https://www.youtube.com/@panscischool/featured",
       "videos": [
         {
+          "title": "用量才 14%，怎麼多出 200 美金？Claude 和 Claude Duet 差在哪｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=5UXoO5a28lA",
+          "published": "2027-01-01",
+          "age": "Today",
+          "is_new_today": false
+        },
+        {
+          "title": "出門不用再背電腦？Claude、Codex、Antigravity 遠端功能實測｜泛科學院",
+          "url": "https://www.youtube.com/watch?v=iNIL7QvKv44",
+          "published": "2026-12-31",
+          "age": "1 day ago",
+          "is_new_today": false
+        },
+        {
           "title": "2027 年才開始學 AI 還來得及嗎？「大睡理論」聊泛科學這一年踩過的坑",
           "url": "https://www.youtube.com/watch?v=iTgK98GvPtQ",
           "published": "2026-12-31",
@@ -273,24 +287,10 @@
           "is_new_today": false
         },
         {
-          "title": "拔掉網路就安全？中國 AI 地端模型實測：LM Studio 五個安全檢查｜泛科學院",
-          "url": "https://www.youtube.com/watch?v=MHMRbnPSIT4",
-          "published": "2026-12-22",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "不用拍也不用剪！82 張貓咪照變成卡點短影音｜Antigravity ＋ Nano Banana 3 AI 教學 ｜泛科學院",
-          "url": "https://www.youtube.com/watch?v=mIFW4WcNx8Q",
-          "published": "2026-12-17",
-          "age": "2 weeks ago",
-          "is_new_today": false
-        },
-        {
-          "title": "同樣天天用 AI 為什麼有人越用越強、有人越用越笨？",
-          "url": "https://www.youtube.com/watch?v=JNNAp_G_fO4",
-          "published": "2026-12-10",
-          "age": "3 weeks ago",
+          "title": "都 2026 年底了，還有誰在手搓 AI 影片？",
+          "url": "https://www.youtube.com/watch?v=Hpq_AEoULxw",
+          "published": "2026-12-26",
+          "age": "6 days ago",
           "is_new_today": false
         }
       ]
@@ -300,6 +300,13 @@
       "handle": "@YAHAClass",
       "url": "https://www.youtube.com/@YAHAClass/featured",
       "videos": [
+        {
+          "title": "RAG、Agent、微调听了一堆还是不会用？53分钟零基础学透AI：告别套话、瞎编与烧钱踩坑",
+          "url": "https://www.youtube.com/watch?v=T9ZOgRiUJ5A",
+          "published": "2027-01-01",
+          "age": "Today",
+          "is_new_today": false
+        },
         {
           "title": "Google Antigravity 31 个斜杠命令真机全测：:plan :swarm :compact 这 2 个坑别踩！",
           "url": "https://www.youtube.com/watch?v=fwZzTbU34ik",
@@ -315,24 +322,17 @@
           "is_new_today": false
         },
         {
+          "title": "AI 做 2D 游戏开源神器！一句话生成整套动作地图直出 Godot，免 API Key #shorts",
+          "url": "https://www.youtube.com/watch?v=qFMiS4t9SKY",
+          "published": "2026-12-29",
+          "age": "3 days ago",
+          "is_new_today": false
+        },
+        {
           "title": "Google Antigravity 视频剪辑完整教程：零 PR 搭风格克隆工厂，5.6 秒出片（免费额度真相 + 避坑）",
           "url": "https://www.youtube.com/watch?v=kLTAavmj9U8",
           "published": "2026-12-26",
           "age": "6 days ago",
-          "is_new_today": false
-        },
-        {
-          "title": "Google Antigravity 完整新手教程：35 分钟跑通反重力 App + CLI（免费 Gemini Helium + 避坑） 数字人版",
-          "url": "https://www.youtube.com/watch?v=D-7EKmATKDk",
-          "published": "2026-12-23",
-          "age": "1 week ago",
-          "is_new_today": false
-        },
-        {
-          "title": "睡覺時讓 AI 上班！sleepytoken 用掉快過期的 Claude 額度",
-          "url": "https://www.youtube.com/watch?v=-WVNwcl1wRM",
-          "published": "2026-12-19",
-          "age": "1 week ago",
           "is_new_today": false
         }
       ]
